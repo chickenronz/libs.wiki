@@ -1,4 +1,5 @@
 Welcome to the libs wiki!
+[![](https://jitpack.io/v/chickenronz/libs.svg)](https://jitpack.io/#chickenronz/libs)
 
 New Repo,
 
